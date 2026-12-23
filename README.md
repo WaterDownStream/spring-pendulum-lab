@@ -12,21 +12,26 @@ Above that speed, the bead has two stable equilibrium angles. The plot shows how
 
 ## Explore the code
 
-The TypeScript and React app integrates both models with a fourth-order Runge–Kutta method. [Read the solver excerpts](CODE_EXAMPLES.md) or [download the 32-file source archive](spring-pendulum-lab-source.zip). The [checksum](SHA256SUMS.txt) covers the ZIP.
+The [TypeScript and React app](source/app) integrates both models with a fourth-order Runge–Kutta method. [Read the solver excerpts](CODE_EXAMPLES.md) or [download the 32-file source archive](spring-pendulum-lab-source.zip). The [checksum](SHA256SUMS.txt) covers the ZIP.
 
-Inside the archive, `app/page.tsx` contains the cart model and `app/hoop-lab.tsx` contains the rotating hoop. Each file includes the equations, integration step, energy calculation, and display code.
+The [cart model](source/app/page.tsx) and [rotating hoop](source/app/hoop-lab.tsx) are available in the repository and in the ZIP. Each file includes the equations, integration step, energy calculation, and display code.
 
 ## Run locally
 
-Use Linux with Node.js 22.13 or newer, npm, Bash, curl, flock, and GNU timeout. The archive omits the hosting metadata imported by `vite.config.ts`. For local use without database or storage bindings, supply an empty configuration if the file is missing. Run these commands in the extracted `spring-pendulum-lab/` folder.
+Use Linux with Node.js 22.13 or newer, npm, Bash, curl, flock, and GNU timeout. The source omits the hosting metadata imported by `vite.config.ts`. For local use without database or storage bindings, supply an empty configuration if the file is missing. Run these commands in [source](source/) or in the extracted `spring-pendulum-lab/` folder.
 
 ```sh
 mkdir -p .openai
 if [ ! -f .openai/hosting.json ]; then
   printf '%s\n' '{}' > .openai/hosting.json
 fi
+chmod +x scripts/*.sh
 npm run install:ci
 npm run dev
 ```
 
-Open the local URL printed by Vite. The bundled README describes the starter framework. The two solver examples above were checked directly against the archived code. The full local development setup has not been tested.
+Open the local URL printed by Vite. The two solver examples above were checked directly against the archived code. The full local development setup has not been tested.
+
+## More to explore
+
+Take the same ideas about motion and energy into the [orbit simulator and astrophysics lessons](labs/README.md), or browse [all my projects](PROJECTS.md).
