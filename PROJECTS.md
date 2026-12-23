@@ -12,7 +12,7 @@ This pipeline searches TESS light curves for periodic transits and isolated dips
 
 **[HEP Studio](https://github.com/WaterDownStream/hep-studio)** · C++23 and Qt 6
 
-I started learning [CERN ROOT](https://github.com/WaterDownStream/ROOT---CERN) during my first-year internship. HEP Studio is a desktop workspace for high-energy physics analysis that runs tasks in isolated processes, tracks where results came from, and verifies files during export. [Part 5 is in development](https://github.com/WaterDownStream/hep-studio/blob/main/STATUS.md).
+I started learning [CERN ROOT](https://github.com/WaterDownStream/ROOT---CERN) during my first-year internship. HEP Studio is a desktop workspace for high-energy physics analysis that runs tasks in isolated processes, tracks where results came from, and verifies files during export. [Part 5 is in development](https://github.com/WaterDownStream/hep-studio/blob/main/STATUS.md). My [C++ notes](https://github.com/WaterDownStream/C) use its unit conversion code to explain how mixed units work.
 
 ## Physics you can explore
 
